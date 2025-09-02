@@ -1,0 +1,9 @@
+{
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "name": "jogo-adivinhacao",
+    "dependencies": {
+        "readline-sync": "^1.4.10"
+    }
+}
